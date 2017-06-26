@@ -2,7 +2,7 @@
 ## Some history of idea.. 
 At the first course of my study in the HSE, I decided to get some practical experience in Android development, so I started surfing the net, looking for some logic games, to create one, that has never been done before
 ## What is the real Sim history? 
-### Wikipedia says that Sim is a pencil-and-paper game that is played by two players. 
+Wikipedia says that Sim is a pencil-and-paper game that is played by two players. 
 Six dots ('vertices') are drawn. Each dot is connected to every other dot by a line ('edge'). 
 Two players take turns connecting any vertices that are still not connected. The first player uses one color, while the second one uses another. Every layer is trying to avoid the creation of a triangle made solely of their color (only triangles with the dots as vertices count; intersections of lines are irrelevant); the player, who is first to create such a triangle, loses immediately. 
 
