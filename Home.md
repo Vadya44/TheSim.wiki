@@ -7,7 +7,7 @@ Six dots ('vertices') are drawn. Each dot is connected to every other dot by a l
 Two players take turns connecting any vertices that are still not connected. The first player uses one color, while the second one uses another. Every layer is trying to avoid the creation of a triangle made solely of their color (only triangles with the dots as vertices count; intersections of lines are irrelevant); the player, who is first to create such a triangle, loses immediately. 
 
 ## The game has already been written with Xamarin framework, but it's functionality seemed to be quite unsatisfactory, that's why I'm now rewriting it, using Android Studio. Old version u can see at repository.
-###[Sim](https://github.com/Vadya44/Sim) 
+[Sim](https://github.com/Vadya44/Sim) 
 ## Moscow, 2017
 // Some screenshots of Intro and Menu Scenes:
 ![Intro Scene](https://image.ibb.co/bVScYQ/2017_06_26_22_45_32.png)
