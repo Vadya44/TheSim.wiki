@@ -10,5 +10,5 @@ At the first course of my study in the HSE, I decided to get some practical expe
 ## The game has already been written with Xamarin framework, but it's functionality seemed to be quite unsatisfactory, that's why I'm now rewriting it, using Android Studio. 
 ## Moscow. 2017
 // Some screenshots of Intro and Menu Scenes:
-###![Intro Scene](https://image.ibb.co/bVScYQ/2017_06_26_22_45_32.png)
-###![Menu Scene](https://image.ibb.co/ewHcYQ/2017_06_26_22_45_13.png)
+![Intro Scene](https://image.ibb.co/bVScYQ/2017_06_26_22_45_32.png)
+![Menu Scene](https://image.ibb.co/ewHcYQ/2017_06_26_22_45_13.png)
